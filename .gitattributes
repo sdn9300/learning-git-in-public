@@ -1,0 +1,33 @@
+# ==============================================================================
+# Git Blueprint Attributes Template: Notebook Diff & End-of-Line Settings
+# ==============================================================================
+
+# --- Auto-detect text files and perform LF normalization ---
+* text=auto
+
+# --- Ensure shell scripts and hooks always use LF line endings ---
+*.sh text eol=lf
+.git-hooks/* text eol=lf
+
+# --- Jupyter Notebooks custom diff setup ---
+# To make this active, users should install nbdime: `pip install nbdime`
+# then configure it: `nbdime config-git --enable --global`
+*.ipynb diff=ipynb
+*.ipynb merge=ipynb
+
+# --- Large Binary Files handling ---
+# These extensions are marked as binary to prevent Git from attempting line-by-line diffs
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.tar.gz binary
+*.pkl binary
+*.pickle binary
+*.parquet binary
+*.pt binary
+*.pth binary
+*.onnx binary

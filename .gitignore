@@ -1,0 +1,112 @@
+# ==============================================================================
+# Git Blueprint Ignore Template: Python, Data Science, and Agentic AI
+# ==============================================================================
+
+# --- Python Core & Bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Virtual Environments ---
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Jupyter Notebooks (Checkpoint & Cache) ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+.ipynb_checkpoints/
+# Note: Keep the .ipynb files themselves, but ignore checkpoints and temporary exports
+# *.html
+# *.pdf
+
+# --- Credentials, Secrets, and Keys (CRITICAL) ---
+.env*
+!.env.example
+*.pem
+*.key
+*.secret
+credentials.json
+client_secrets.json
+.secrets/
+secrets.yaml
+openai_api_key.txt
+anthropic_api_key.txt
+gemini_api_key.txt
+
+# --- Data Science Data & Artifacts (Large Files) ---
+# Raw data should NEVER be committed to Git. Use Git LFS or DVC instead.
+data/
+datasets/
+raw_data/
+processed_data/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.jsonl
+*.h5
+*.hdf5
+*.nc
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# --- Machine Learning Model Checkpoints & Weights ---
+models/
+checkpoints/
+saved_models/
+*.pt
+*.pth
+*.onnx
+*.bin
+*.pkl
+*.joblib
+*.pb
+*.weights
+*.ckpt
+
+# --- Agentic AI Engine Temp Files & Execution Logs ---
+logs/
+*.log
+.agent_memory/
+.memory/
+run_logs/
+trajectory_*.json
+agent_workspace/
+workspace/
+tmp/
+temp/
+
+# --- IDEs & OS Settings ---
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
